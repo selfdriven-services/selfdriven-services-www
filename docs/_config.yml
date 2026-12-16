@@ -1,14 +1,13 @@
-title: "selfdriven Institute"
-description: "
-The selfdriven Institute is a gathering place for those reimagining how society governs itself — not through control, but through care, curiosity, and shared purpose."
-baseurl: ""
-url: ""
-defaults:
-  - scope:
-      path: "pages"
-      type: "pages"
-    values:
-      layout: default
+title: "selfdriven Services"
+description: "The selfdriven services team can help your community and organisation with a range of services."
+context: "services"
+repo: "selfdriven-services"
+
+# url and baseurl are left unset on purpose. GitHub Pages fills them in at build time,
+# so the same build works at <org>.github.io/<repo>/ and, once CNAME is added, at the
+# custom domain. Every internal link goes through the relative_url filter.
+
+contact_email: "team@selfdriven.services"
+
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+  - jekyll-sitemap

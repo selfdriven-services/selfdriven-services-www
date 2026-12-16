@@ -1,0 +1,10 @@
+	<header class="header">
+		<a class="logo" href="{{ '/' | relative_url }}"><img class="logo-services" src="{{ '/assets/img/selfdriven-logo-services-flamingo-transparent.png' | relative_url }}" alt="selfdriven services" width="2000" height="350" /></a>
+		<nav class="nav" aria-label="Main navigation">
+			<a href="{{ '/#about' | relative_url }}">About</a>
+			<a href="{{ '/#services' | relative_url }}">Services</a>
+			<a href="{{ '/specialist' | relative_url }}"{% if page.url == '/specialist' %} aria-current="page"{% endif %}>Specialist Services</a>
+			<a href="{{ '/team' | relative_url }}"{% if page.url == '/team' %} aria-current="page"{% endif %}>Team</a>
+			<a href="{{ '/contact' | relative_url }}"{% if page.url == '/contact' %} aria-current="page"{% endif %}>Contact</a>
+		</nav>
+	</header>

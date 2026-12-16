@@ -1,0 +1,49 @@
+# Order is the order shown on /team. role_url is optional.
+- name: "Damian Noonan"
+  role: "Systems Design"
+  photo: damian-noonan.jpg
+  size: 400
+  linkedin: "https://www.linkedin.com/in/damian-noonan-9942891"
+- name: "Mark Byers"
+  role: "Technical Design"
+  role_url: "https://selfdriven.foundation/research"
+  photo: mark-byers.jpg
+  size: 800
+  linkedin: "https://www.linkedin.com/in/marknbyers"
+- name: "Bence Lukacs"
+  role: "Organisational Development"
+  role_url: "https://selfdriven.foundation/research"
+  photo: bence-lukacs.jpg
+  size: 800
+  linkedin: "https://linkedin.com/in/bencelukacs"
+- name: "Peter Horsfall"
+  role: "Processes Design"
+  role_url: "https://selfdriven.foundation/research"
+  photo: peter-horsfall.jpg
+  size: 800
+  linkedin: "https://www.linkedin.com/in/peterhorsfall"
+- name: "Mark Harricks"
+  role: "Product & Marketing"
+  photo: mark-harricks.jpg
+  size: 200
+  linkedin: "https://www.linkedin.com/in/mark-harricks-46896726/"
+- name: "Sandeep Pandey"
+  role: "Engineering"
+  photo: sandeep-pandey.jpg
+  size: 649
+  linkedin: "https://linkedin.com/in/sandeep-pandey-9036596"
+- name: "Milan Houter"
+  role: "Brand & Design"
+  photo: milan-houter.jpg
+  size: 800
+  linkedin: "https://nl.linkedin.com/in/milanhouter"
+- name: "Simon DeRosa"
+  role: "Financial Systems"
+  photo: simon-de-rosa.jpg
+  size: 400
+  linkedin: "https://www.linkedin.com/in/simon-de-rosa-2076497"
+- name: "Garry Golden"
+  role: "Strategy"
+  photo: garry-golden.jpg
+  size: 800
+  linkedin: "https://www.linkedin.com/in/garrygolden"
